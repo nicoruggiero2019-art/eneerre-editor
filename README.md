@@ -1,10 +1,10 @@
-﻿# EDITOR ENEERRE
+# EDITOR ENEERRE
 
 Editor semiautomático para videos de gameplay: convierte un crudo en una secuencia editable para Premiere (XML), con detección de momentos, cortes y apoyo de un modelo local (Ollama).
 
 ## Requisitos
 
-- Python 3.11+
+- Python 3.12 (el instalador lo exige)
 - [Ollama](https://ollama.com) con un modelo local (solo para la parte semántica; se usa solo `127.0.0.1`)
 - Windows (los scripts de instalación son `.ps1` / `.cmd`)
 
