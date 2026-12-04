@@ -1,0 +1,73 @@
+[
+  {
+    "source_id": "b47d706b2780d072ab90",
+    "unit_id": "messi_payoff",
+    "author": "assistant_evidence_review",
+    "before": {
+      "id": "messi_payoff",
+      "event_id": "messi_payoff",
+      "start": 281.2,
+      "end": 289.3,
+      "role": "punchline",
+      "information": "Compara la espera de sesenta minutos con Messi en 2006.",
+      "requires": [
+        "bench_setup"
+      ],
+      "decision": "keep",
+      "status": "reviewed",
+      "confidence": 0.82,
+      "evidence_ids": [
+        "t0s0037",
+        "f_288000",
+        "f_284000",
+        "f_287000"
+      ],
+      "reason": "Información concreta del primer partido; tiempos relativos al extracto 24:00–31:00.",
+      "visual_claim": false,
+      "attribution": {
+        "speaker": "unknown",
+        "confidence": 0,
+        "basis": "Audio mixto sin diarización"
+      },
+      "location": "match",
+      "value": 4,
+      "provenance": "assistant_review_text_and_sampled_images",
+      "audio_listened": false
+    },
+    "after": {
+      "id": "messi_payoff",
+      "event_id": "messi_payoff",
+      "start": 281.2,
+      "end": 289.3,
+      "role": "punchline",
+      "information": "Compara la espera de sesenta minutos con Messi en 2006.",
+      "requires": [
+        "bench_setup"
+      ],
+      "decision": "keep",
+      "status": "reviewed",
+      "confidence": 0.82,
+      "evidence_ids": [
+        "t0s0037",
+        "f_288000",
+        "f_284000",
+        "f_287000"
+      ],
+      "reason": "La comparación humorística exige la espera previa en el banco; mencionar Messi por sí solo no demuestra humor.",
+      "visual_claim": false,
+      "attribution": {
+        "speaker": "unknown",
+        "confidence": 0,
+        "basis": "Audio mixto sin diarización"
+      },
+      "location": "match",
+      "value": 4,
+      "provenance": "assistant_evidence_review",
+      "audio_listened": false
+    },
+    "text_examples": [
+      " No puedo jugar, no puedo jugar, pero 60 minutos soy como Messi en el 2006 y vuelo bastante increíble."
+    ],
+    "retraining": false
+  }
+]

@@ -1,0 +1,17 @@
+# EDITOR ENEERRE V3
+
+Abrí INICIAR_EDITOR.cmd. La interfaz anterior sigue disponible; se agregó **Microselección V3**. Para Elevated Dread abrí projects/d875128ec2c6549c99ba/plan_v3.json. XML nuevo: ELEVATED_DREAD_ROUGH_V3.xml. Conservá working.mov y su ubicación para Premiere. V1/V2 no se reemplazan.
+
+1. **Preparar revisión** reutiliza la caché. En un juego nuevo crea candidatos y huecos por investigar, no una historia inventada.
+2. Elegí una unidad, ajustá IN/OUT en segundos, función, información y decisión: keep conservar, optional opcional, drop omitir, review pendiente. **Dividir unidad** permite separar información y relleno. Marcá “información imprescindible” solo en la parte que la comunica; revisá los IDs de dependencia si antes apuntaban al bloque entero.
+3. **Guardar corrección** registra autor, evidencia y cambio. **Generar V3** comprueba dependencias, grupos de humor/terror y puentes; escribe plan y XML independientes. Lo desconocido permanece. Una duración objetivo no elimina información obligatoria.
+4. **Comparar V3** muestra qué se pierde/recupera y enlaza los previews. En la pestaña de empalmes, reproducí y escuchá cada unión antes de marcarla revisada. Ajustá IN/OUT si una frase o sonido queda cortado. Los avisos ASR no sustituyen el oído.
+5. **Exportar revisión** prepara un ZIP local de hasta 120 segundos con clip, fotogramas, evidencia y consigna. Se puede abrir manualmente en Claude u otra interfaz autorizada; el programa no lo sube. Importá el JSON devuelto con **Importar candidatos** y revisalo. Grupos/dependencias incompletos bloquean la adopción; ampliar la ventana por CLI o dividir la unidad antes de exportar.
+
+El motor no es todavía un editor audiovisual autónomo. Las dos propuestas entregadas tuvieron interpretación del asistente sobre texto e imágenes muestreadas; no hubo escucha directa. La voz del juego/TTS/ENEERRE sigue desconocida cuando no se pudo atribuir. No se garantiza que todos los mejores chistes estén detectados. Los modelos locales y las respuestas externas producen candidatos, nunca aprobación automática. Las correcciones se guardan como ejemplos; no reentrenan modelos.
+
+Modo local: no requiere API paga. Ollama sigue desactivado por defecto; no se descargó ningún modelo ni se habilitó una API externa. Configuración existente: config/editorial_v2.json. El adaptador local conserva sus comprobaciones de dirección local. Calidad editorial de Ollama no evaluada en este equipo.
+
+Viabilidad investigada: [Ollama GPU](https://docs.ollama.com/gpu) no lista RX 570 entre las GPU AMD compatibles con ROCm para Windows; Vulkan no se probó. [Gemma 3 4B](https://ollama.com/library/gemma3:4b), aproximadamente 3,4 GB de pesos, acepta imágenes/texto pero eso no es comprender sonido; [Qwen3 4B](https://registry.ollama.com/library/qwen3/tags), aproximadamente 2,5 GB, sirve para texto. RAM total, contexto y velocidad real requieren prueba antes de instalar; no se prometen tiempos ni aceleración. Priorizar ventanas pequeñas. [Claude confirma facturación separada de API y suscripción](https://support.claude.com/en/articles/9876003-i-have-a-paid-claude-subscription-pro-max-team-or-enterprise-plans-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan).
+
+Referentes y observaciones verificadas: docs/REFERENTES_EDICION_GAMING.md. Segundo ensayo: projects/e313cbf2770652c3e7b7_trial_1440_1860/ENSAYO_OTRO_GAMEPLAY.md. Es parcial (7 minutos del bruto), con catálogo propio.

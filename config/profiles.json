@@ -1,0 +1,55 @@
+{
+  "TERROR": {
+    "pre": 14,
+    "post": 8,
+    "quiet": 18,
+    "keywords": [
+      "miedo",
+      "ruido",
+      "puerta",
+      "qué fue",
+      "no puede",
+      "mierda",
+      "pará"
+    ]
+  },
+  "HUMOR": {
+    "pre": 7,
+    "post": 6,
+    "quiet": 14,
+    "keywords": [
+      "jaj",
+      "boludo",
+      "qué es",
+      "no puede",
+      "jod",
+      "ridículo"
+    ]
+  },
+  "FUTBOL": {
+    "pre": 12,
+    "post": 8,
+    "quiet": 18,
+    "keywords": [
+      "gol",
+      "penal",
+      "ganar",
+      "desafío",
+      "partido",
+      "vamos"
+    ]
+  },
+  "NARRATIVO": {
+    "pre": 12,
+    "post": 8,
+    "quiet": 25,
+    "keywords": [
+      "misión",
+      "historia",
+      "objetivo",
+      "dice",
+      "tenemos",
+      "buscar"
+    ]
+  }
+}

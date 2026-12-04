@@ -1,0 +1,147 @@
+{
+  "source_original_unchanged": true,
+  "working_reinspection": {
+    "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\working.mov",
+    "id": "4854ee979833597a73be",
+    "fps": "60",
+    "width": 1920,
+    "height": 1080,
+    "video_codec": "h264",
+    "video_start": 0.0,
+    "duration": 1439.9996666666666,
+    "frames": 86400,
+    "audio": [
+      {
+        "index": 1,
+        "channels": 2,
+        "sample_rate": 48000,
+        "codec": "pcm_s16le",
+        "start": 0.0,
+        "duration": 1439.999667
+      }
+    ],
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "vfr": false,
+    "timestamp_audit": {
+      "packets": 86400,
+      "irregular": 0,
+      "missing": 0
+    },
+    "warnings": [],
+    "validated": true
+  },
+  "xml_structural": true,
+  "clips": 21,
+  "joins": 20,
+  "duration_seconds": 938.4166666666666,
+  "word_boundary_violations": [],
+  "previews": [
+    {
+      "join": 1,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_001.mp4"
+    },
+    {
+      "join": 2,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_002.mp4"
+    },
+    {
+      "join": 3,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_003.mp4"
+    },
+    {
+      "join": 4,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_004.mp4"
+    },
+    {
+      "join": 5,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_005.mp4"
+    },
+    {
+      "join": 6,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_006.mp4"
+    },
+    {
+      "join": 7,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_007.mp4"
+    },
+    {
+      "join": 8,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_008.mp4"
+    },
+    {
+      "join": 9,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_009.mp4"
+    },
+    {
+      "join": 10,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_010.mp4"
+    },
+    {
+      "join": 11,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_011.mp4"
+    },
+    {
+      "join": 12,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_012.mp4"
+    },
+    {
+      "join": 13,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_013.mp4"
+    },
+    {
+      "join": 14,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_014.mp4"
+    },
+    {
+      "join": 15,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_015.mp4"
+    },
+    {
+      "join": 16,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_016.mp4"
+    },
+    {
+      "join": 17,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_017.mp4"
+    },
+    {
+      "join": 18,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_018.mp4"
+    },
+    {
+      "join": 19,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_019.mp4"
+    },
+    {
+      "join": 20,
+      "seconds": 4.021354,
+      "path": "<proyecto>\\projects\\d875128ec2c6549c99ba\\join_020.mp4"
+    }
+  ],
+  "gui_real_project_load": true,
+  "premiere_import_tested": false,
+  "narrative_human_review_pending": true,
+  "selection_origin": "assisted_transcript_contact_review",
+  "xml_sequence_name": "ELEVATED_DREAD_ROUGH_WIP",
+  "audio_output_routing_explicit": true,
+  "automated_tests": 26
+}

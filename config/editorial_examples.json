@@ -1,0 +1,28 @@
+[
+  {
+    "id": "literal_object_query",
+    "origin": "Elevated Dread revisión 17:30",
+    "transcript": "¿Sopa de tomate?",
+    "visual_context": "Hay latas rotuladas Tomato Soup.",
+    "lesson": "No convertir una pregunta literal en chiste sobre manchas. Revisar imagen cercana; una sola imagen posterior al comentario puede ocultar el objeto."
+  },
+  {
+    "id": "job_incongruity",
+    "origin": "Elevated Dread revisión 06:52",
+    "setup": "La tarea es repartir flyers; el juego habilita esconderse y correr.",
+    "payoff": "Comentario sobre buscar un trabajo serio.",
+    "lesson": "Conservar demostración de las mecánicas y tarea antes del remate."
+  },
+  {
+    "id": "tts_attribution",
+    "origin": "Elevated Dread revisión 12:45",
+    "observation": "El comentario dice que el susto fue por TTS.",
+    "lesson": "Guardar como TTS declarado; no atribuirlo al juego ni fingir diarización."
+  },
+  {
+    "id": "babyscare_gap",
+    "origin": "Elevated Dread revisión 17:48–17:55",
+    "observation": "El montaje cortaba de observar al bebé a una reacción posterior.",
+    "lesson": "Proteger el intervalo causal completo incluso si no hay palabras transcritas."
+  }
+]

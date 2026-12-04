@@ -1,0 +1,1 @@
+{"policy":{"min_confidence":0.6,"seconds_cost":0.055,"over_target_cost":0.12,"join_cost":1.6,"short_gap_seconds":4.5},"ollama":{"enabled":false,"endpoint":"http://127.0.0.1:11434","model":"","vision":false}}

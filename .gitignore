@@ -1,0 +1,28 @@
+.venv/
+models/
+projects/
+backups/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/tmp*/
+tests/results_phase1*/
+*.log
+*.tmp
+*.partial.*
+*.mp4
+*.mkv
+*.mov
+*.ts
+*.wav
+*.avi
+*.zip
+.env
+.env.*
+
+# Proyectos de video personales (material propio, no se publica)
+FEARS_TO_FATHOM/
+OUTLAST/
+PUNCH THE WALLS/
+editornr.skill
+
